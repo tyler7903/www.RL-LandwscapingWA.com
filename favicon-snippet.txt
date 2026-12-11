@@ -1,0 +1,10 @@
+<!-- RL Favicon — Riverside Landscaping -->
+<!-- Put favicon.ico, favicon-512.png and apple-touch-icon.png -->
+<!-- in the same folder as index.html on Cloudflare, then -->
+<!-- paste these lines inside the <head> of index.html, -->
+<!-- right after the <title> line. -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
